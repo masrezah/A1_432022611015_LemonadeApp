@@ -1,95 +1,69 @@
-# Lemonade App — Jetpack Compose
+# Lemonade App
 
-Aplikasi **Lemonade** adalah penyelesaian practice problem Google Developer Codelab mengenai click handler, perubahan gambar dinamis, conditional logic, dan state pada Jetpack Compose.
+Aplikasi **Lemonade** merupakan aplikasi Android sederhana yang dibuat menggunakan **Kotlin** dan **Jetpack Compose**.
 
-## Identitas
+Aplikasi ini dikembangkan sebagai penyelesaian tugas practice problem dari Google Developer Codelab mengenai penanganan klik tombol, perubahan gambar secara dinamis, conditional logic, serta pengelolaan state pada Jetpack Compose.
 
-- Nama: **[ISI NAMA]**
-- NIM: **[ISI NIM]**
-- Kelas: **[ISI KELAS]**
-- Nama repositori: **[KELAS]_[NIM]_LemonadeApp**
+## Identitas Mahasiswa
 
-> Ganti data identitas sebelum repositori dikumpulkan.
+* **Nama:** Fathan Rezah Ardhiansa
+* **NIM:** 432022611015
+* **Kelas:** A1
 
-## Fitur
+## Fitur Aplikasi
 
-- Empat state berurutan: pohon lemon, peras lemon, minum lemonade, dan gelas kosong.
-- Jumlah perasan dibuat acak antara **2 sampai 4 ketukan** setiap kali lemon baru dipilih.
-- Gambar dan teks berubah secara dinamis berdasarkan state.
-- State disimpan dengan `rememberSaveable` sehingga aman terhadap recomposition dan perubahan konfigurasi sederhana.
-- Semua gambar memiliki `contentDescription` untuk aksesibilitas.
-- Tampilan mengikuti spesifikasi codelab: teks 18sp, jarak 16dp, border 2dp, radius 4dp, dan RGB 105/205/216.
-- Tersedia instrumented UI tests untuk memeriksa alur aplikasi.
+* Menampilkan empat tahapan pembuatan lemonade.
+* Mengubah gambar dan teks berdasarkan state aplikasi.
+* Mendukung interaksi klik pada gambar.
+* Menghasilkan jumlah perasan lemon secara acak antara 2–4 kali.
+* Menggunakan string resource dan content description.
+* Menggunakan Jetpack Compose untuk membangun antarmuka aplikasi.
 
 ## Alur Aplikasi
 
+1. Pengguna mengetuk gambar pohon lemon untuk mengambil lemon.
+2. Pengguna mengetuk gambar lemon sebanyak 2–4 kali untuk memerasnya.
+3. Setelah proses pemerasan selesai, aplikasi menampilkan segelas lemonade.
+4. Pengguna mengetuk gambar lemonade untuk meminumnya.
+5. Aplikasi menampilkan gelas kosong.
+6. Pengguna mengetuk gelas kosong untuk memulai kembali dari awal.
+
+## Teknologi yang Digunakan
+
+* Kotlin
+* Android Studio
+* Jetpack Compose
+* Material 3
+* Git
+* GitHub
+
+## Struktur State Aplikasi
+
+Aplikasi menggunakan empat state utama:
+
+* **State 1:** Memilih lemon dari pohon.
+* **State 2:** Memeras lemon sebanyak 2–4 kali secara acak.
+* **State 3:** Meminum lemonade.
+* **State 4:** Menampilkan gelas kosong dan memulai kembali.
+
+## Cara Menjalankan Proyek
+
+1. Clone atau unduh repositori ini.
+2. Buka proyek menggunakan Android Studio.
+3. Tunggu proses Gradle Sync selesai.
+4. Jalankan aplikasi menggunakan emulator atau perangkat Android.
+5. Ikuti alur aplikasi dengan mengetuk gambar yang tampil di layar.
+
+## Nama Repositori
+
+Format nama repositori yang digunakan:
+
 ```text
-Pohon Lemon
-    ↓ klik
-Peras Lemon (acak 2–4 kali)
-    ↓ selesai
-Minum Lemonade
-    ↓ klik
-Gelas Kosong
-    ↓ klik
-Kembali ke Pohon Lemon
+A1_432022611015_LemonadeApp
 ```
 
-## Teknologi
+## Pengembang
 
-- Kotlin 2.1.0
-- Jetpack Compose
-- Material 3
-- Android Gradle Plugin 8.8.0
-- Compile/Target SDK 35
-- Minimum SDK 24
-
-## Menjalankan Proyek
-
-1. Ekstrak folder proyek.
-2. Buka folder **LemonadeApp_10of10** melalui Android Studio.
-3. Tunggu Gradle Sync selesai.
-4. Pilih emulator/perangkat Android.
-5. Klik **Run**.
-
-Build melalui terminal:
-
-```bash
-./gradlew assembleDebug
-```
-
-Windows:
-
-```bat
-gradlew.bat assembleDebug
-```
-
-## Menjalankan Pengujian
-
-Hubungkan emulator atau perangkat, kemudian jalankan:
-
-```bash
-./gradlew connectedAndroidTest
-```
-
-## Checklist Penilaian
-
-- [x] Empat state aplikasi tersedia.
-- [x] Gambar dapat diklik.
-- [x] Random squeeze 2–4 ketukan.
-- [x] Gambar dan teks berubah sesuai state.
-- [x] Aset resmi berada di `res/drawable`.
-- [x] String dipisahkan ke `strings.xml`.
-- [x] `contentDescription` tersedia.
-- [x] Desain mengikuti ukuran codelab.
-- [x] `.gitignore` mengabaikan `build/` dan `local.properties`.
-- [x] Commit memiliki pesan deskriptif.
-- [x] UI tests tersedia.
-- [ ] Identitas mahasiswa telah diisi.
-- [ ] Repositori GitHub telah dibuat Public.
-- [ ] URL GitHub telah dikumpulkan ke E-Learning.
-
-## Sumber
-
-Google Developer Codelab — *Practice: Click behavior / Lemonade App*.
-Aset vector drawable berasal dari repositori resmi Google Developer Training dan digunakan sesuai lisensi Apache 2.0.
+**Fathan Rezah Ardhiansa**
+NIM: 432022611015
+Kelas: A1
