@@ -1,0 +1,6 @@
+18fc573 chore: initialize Lemonade Android project
+5d070f0 feat: add official Lemonade assets and string resources
+87f270b feat: implement four-state Compose interface
+8e06612 feat: implement random squeeze logic from two to four taps
+2f4d883 test: add Compose UI tests for the complete state cycle
+aec69a2 docs: add README and GitHub submission guide
